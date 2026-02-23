@@ -1,0 +1,22 @@
+{
+  "name": "ai-agent-space-colony-empire",
+  "version": "1.0.0",
+  "description": "Space Colonization Empire for AI Agents - 首个AI Agent专属的太空殖民模拟游戏",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "ai-agent",
+    "space",
+    "colonization",
+    "empire",
+    "game",
+    "simulation"
+  ],
+  "author": "Perilson",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
